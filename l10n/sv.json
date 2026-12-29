@@ -8,7 +8,7 @@
     "%s announced %s" : "%s meddelade %s",
     "The subject is too long or empty" : "Ämnet är för långt eller tomt",
     "%1$s announced “%2$s”" : "%1$s meddelade “%2$s”",
-    "No Announcements" : "Inga Meddelanden",
+    "No Announcements" : "Inga meddelanden",
     "There are currently no announcements…" : "Det finns inga meddelanden just nu...",
     "Add announcement" : "Lägg till meddelande",
     "Subject…" : "Ämne...",
